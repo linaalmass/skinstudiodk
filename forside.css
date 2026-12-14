@@ -1,0 +1,94 @@
+header {
+  background-color: #f8f5ef;
+}
+
+body {
+  background-color: #ceb299;
+}
+
+/***** Skrift *****/
+h1 {
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+h2, h3 {
+  font-family: "Inria Serif", serif;
+  font-weight: 400;
+  font-style: italic;
+  color: #593e32;
+}
+
+.slideshow_tekst {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #f8f5ef;
+  z-index: 2;
+  text-align: center;
+}
+
+/***** Billed kausel *****/
+
+.slideshow {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.slideshow_track {
+  display: flex;
+  width: 400%;
+  animation: glide 40s infinite linear;
+}
+
+.slideshow_track img {
+  width: 25%;
+  height: 100vh;
+  object-fit: cover;
+}
+
+@keyframes glide {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-75%);
+  }
+}
+
+.slideshow::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(30, 20, 12, 0.45);
+  z-index: 0;
+}
+
+/***** book tid knap *****/
+.cta_knap {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.9rem 2.5rem;
+
+  background-color: #593e32;
+  color: #f8f5ef;
+  font-weight: 700;
+
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-weight: 100;
+  text-decoration: none;
+  border-radius: 10px;
+  border: none;
+}
+
+.cta_knap:hover {
+  background-color: #705a46;
+}
