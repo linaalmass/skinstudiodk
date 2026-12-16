@@ -1,0 +1,198 @@
+/***** Reset *****/
+body {
+  margin: 0;
+  background-color: #ceb299;
+}
+
+/***** progress-bar *****/
+html::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 999;
+
+  width: 100%;
+  height: 10px;
+
+  background-color: #593e32;
+
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+
+  animation: vokser linear;
+  animation-timeline: scroll();
+}
+
+@keyframes vokser {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+/***** header og nav *****/
+header {
+  display: flex;
+  align-items: center;
+
+  gap: 2rem;
+
+  padding: 0.75rem 2rem;
+
+  background-color: #ffffff;
+
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo-img {
+  height: 5rem;
+  width: auto;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+
+  margin-left: auto;
+  gap: 1.75rem;
+}
+
+nav a {
+  color: #2b2b23;
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #593e32;
+}
+
+/***** knapper i headeren *****/
+.knap {
+  display: inline-block;
+
+  padding: 0.6rem 1.4rem;
+
+  font-family: "Inter", sans-serif;
+  font-size: 0.95rem;
+  text-decoration: none;
+  white-space: nowrap;
+
+  border-radius: 10px;
+
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+/* Lys knap (outline-stil — den nyeste version) */
+.knap.lys {
+  background-color: #f8f5ef;
+  border: 1px solid #593e32;
+  color: #593e32;
+}
+
+.knap.lys:hover {
+  background-color: #eaeaea;
+  border-color: #705a46;
+}
+
+/* Mørk knap */
+.knap.mork {
+  background-color: #593e32;
+  color: #f8f5ef;
+}
+
+.knap.mork:hover {
+  background-color: #705a46;
+}
+
+/***** burger *****/
+.burger {
+  display: none;
+
+  background: none;
+  border: none;
+
+  font-size: 2rem;
+  color: #2b2b23;
+  cursor: pointer;
+}
+
+/***** Footer *****/
+.sidefod {
+  background-color: #ffffff;
+  color: #6b6b5f;
+
+  padding: 2rem 3rem;
+
+  font-family: "Inria Serif", serif;
+  font-style: italic;
+  font-size: 0.95rem;
+}
+
+.sidefod a {
+  color: #6b6b5f;
+  text-decoration: none;
+}
+
+.sidefod a:hover {
+  color: #593e32;
+}
+
+.footer-top,
+.footer-bund {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.sociale-medier,
+.footer-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.footer-linje {
+  border: none;
+  border-top: 1px solid #eaeaea;
+  margin: 1.5rem 0;
+}
+
+/***** MOBIL (samlet i ÉN media query) *****/
+@media (max-width: 768px) {
+  header {
+    flex-wrap: wrap;
+    gap: 0.75rem 1rem;
+    padding: 0.75rem 1rem;
+  }
+
+  .burger {
+    display: block;
+    margin-left: auto;
+  }
+
+  nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem 0;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  .logo-img {
+    height: 4rem;
+  }
+}

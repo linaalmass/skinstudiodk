@@ -1,23 +1,18 @@
-header {
-  background-color: #f8f5ef;
-}
-
-body {
-  background-color: #ceb299;
-}
-
 /***** Skrift *****/
 h1 {
   font-family: "Inria Serif", serif;
   font-weight: 400;
   font-style: italic;
+  font-size: 3rem;
 }
 
-h2, h3 {
+h2,
+h3 {
   font-family: "Inria Serif", serif;
   font-weight: 400;
   font-style: italic;
   color: #593e32;
+  font-size: 1.5rem;
 }
 
 .slideshow_tekst {
@@ -28,9 +23,17 @@ h2, h3 {
   color: #f8f5ef;
   z-index: 2;
   text-align: center;
+  font-family: "Inter", sans-serif;
 }
 
-/***** Billed kausel *****/
+.underoverskrift {
+  font-family: "Inria Serif", serif;
+  color: #f8f5ef;
+  font-weight: 400;
+  font-style: italic;
+}
+
+/***** Billede kausel *****/
 
 .slideshow {
   width: 100%;
@@ -91,4 +94,91 @@ h2, h3 {
 
 .cta_knap:hover {
   background-color: #705a46;
+}
+
+/***** info boksene *****/
+.info_sektion {
+  max-width: 1000px;
+  margin: 4rem auto;
+  padding: 0 1.5rem;
+  text-align: center;
+}
+
+.info_bokse {
+  display: flex;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.info_boks {
+  flex: 1;
+  background-color: #f8f5ef;
+  border-radius: 16px;
+  padding: 2rem;
+}
+
+.info_sektion h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.info_boks h3 {
+  margin-top: 0;
+  font-weight: 700;
+}
+
+.info_boks p {
+  margin: 0.5rem 0;
+  color: #564333;
+  font-family: "Inter", sans-serif;
+}
+
+.info_boks .cta-knap {
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+  padding: 0.7rem 2rem;
+  font-family: "Inter", sans-serif;
+}
+
+@media (max-width: 600px) {
+  .info_bokse {
+    flex-direction: column;
+  }
+}
+
+/***** tekst-sektion *****/
+
+.om-sektion {
+  max-width: 720px;
+  margin: 4rem auto;
+  padding: 2.5rem 3rem;
+  font-family: "Inter", sans-serif;
+
+  background-color: #f8f5ef;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(86, 67, 51, 0.08);
+  text-align: center;
+}
+
+.om-sektion h2 {
+  margin-bottom: 1.25rem;
+  font-size: 1.8rem;
+}
+
+.om-sektion p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #564333;
+  margin: 0;
+}
+
+.fremhaev {
+  font-weight: 700;
+  color: #593e32;
+}
+@media (max-width: 600px) {
+  .om-sektion {
+    padding: 1.5rem;
+    margin: 2.5rem 1rem;
+  }
 }
