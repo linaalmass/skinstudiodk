@@ -4,12 +4,122 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/forside.css">
+    <link rel="icon" type="image/png" href="billeder/blomst_favicon.png">
+    <title>SkinStudio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="forside.css">
+    <meta name="robots" content="noindex" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
+
+    <header>
+        <img src="billeder/skinstudiologo.png" alt="SkinStudio logo" class="logo-img">
+
+        <button class="burger" aria-label="Åbn menu">☰</button>
+
+        <nav>
+            <a href="laserhaarfjerning.html">Laser hårfjerning</a>
+            <a href="priser.html">Priser</a>
+            <a href="omskinstudio.html">Om SkinStudio</a>
+            <a href="spoergsmaal.html">FAQ</a>
+            <a href="#adresse" class="knap lys">Adresse & åbningstider</a>
+            <a href="https://book.timma.dk/skinstudio" class="knap mork">Book tid</a>
+        </nav>
+    </header>
+
+
+    <main>
+        <div class="slideshow">
+            <div class="slideshow_track">
+                <img src="/billeder/billedekausel1.webp" alt="Kvinde får laser på armen" width="1920" height="1280">
+                <img src="/billeder/billedekausel2.webp" alt="Kvinde får laser på benet" width="1920" height="1280">
+                <img src="/billeder/billedekausel3.webp" alt="Kvinde får laser i ansigtet" width="1920" height="1280">
+                <img src="/billeder/billedekausel4.webp" alt="Laserudstyr" width="1920" height="1280">
+            </div>
+        </div>
+        <div class="slideshow_tekst">
+            <p class="tagline">
+                Velkommen til SkinStudio
+            </p>
+            <h1>
+                Din specialist i laserhårfjerning
+            </h1>
+            <h3 class="underoverskrift">
+                Vi gør én ting – og vi gør det til perfektion
+            </h3>
+            <a href="" class="cta_knap"> Book tid her</a>
+        </div>
+
+        <section class="om-sektion">
+            <h2>Specialister i én ting</h2>
+            <p>
+                Med 8 års erfaring har vi specialiseret os udelukkende i <span class="fremhaev">laserhårfjerning</span>.
+                Det er vores eneste fokus, og netop derfor er vi eksperter på området.
+                Hos SkinStudio er du i professionelle hænder, hvor kvalitet, tryghed og
+                effektive resultater er i centrum.
+            </p>
+        </section>
+
+        <section class="info_sektion">
+            <h2>
+                Adresse og åbningstider
+            </h2>
+            <div class="info_bokse">
+                <div class="info_boks">
+                    <h3>Åbningstider</h3>
+                    <p>
+                        Mandag – søndag: Efter aftale.
+                    </p>
+
+                    <p> Alle behandlinger foregår efter tidsbestilling, </p>
+                    <p>
+                        så vi kan sikre dig en personlig og fleksibel
+                        oplevelse.
+                    </p>
+                </div>
+                <div class="info_boks">
+                    <h3>
+                        Find Os
+                    </h3>
+                    <p>Hulgårdsvej 3. st. tv.</p>
+                    <p>2400 København NV</p>
+                    <p>Tlf: +45 60 82 00 06</p>
+                    <p>Mail: book@skinstudio.dk</p>
+                    <a href="https://maps.google.com/?q=Hulgårdsvej+3,+2400+København+NV" target="_blank"
+                        class="cta-knap">Find vej</a>
+
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="sidefod">
+        <div class="footer-top"> <span>Skønhed lavet med omtanke</span>
+            <div class="sociale-medier">
+                <a href="https://www.instagram.com/skinstudiodk/?hl=da" target="_blank" aria-label="Instagram">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+                    </svg>
+                </a>
+                <a href="https://www.facebook.com/skinstudiodk?locale=da_DK" target="_blank" aria-label="Facebook">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <hr class="footer-linje">
+        <div class="footer-bund"> <span>© 2026 SkinStudio</span> </div>
+    </footer>
+    <script src="login.js"></script>
+    <script src="menu.js"></script>
 
 </body>
 
